@@ -1,4 +1,4 @@
-Your rat data may need preprocessing, therefore here are the preprocessing steps performed by the script mentioned here:
+Your rat data will need preprocessing, therefore here are the preprocessing steps performed by the script mentioned here:
 
 * flip
 * reorder dimensions to standard "RMINC" mouse ordering
