@@ -115,4 +115,4 @@ ImageMath 3 $output RescaleImage $tmpdir/corrected.mnc 0 ${maxval}
 
 #cp -f $tmpdir/weight.mnc $(dirname $output)/$(basename $output .mnc)_mask.mnc
 
-rm -rf $tmpdir```
+rm -rf $tmpdir`
