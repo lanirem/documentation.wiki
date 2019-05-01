@@ -16,13 +16,13 @@ First, have your rat brains in MINC.
 
 ## Preprocessing
 
-Use the tool build by Gabriel (rat-preprocessing.sh) at the end of this page.
+Use the tool `rat-preprocessing.sh` at the end of this page or inside the module `minc-toolkit-extras`.
 
-### NIAGARA instructions.
+### LAVIS instructions.
 
 Load the modules:
 
-`module load intel/2018.2 openblas/0.2.20 gsl/2.4 minc-toolkit/1.9.16 python/3.6.4-anaconda5.1.0 minc-stuffs/0.1.21^minc-toolkit-1.9.16 mouse-thickness/0.1.1^minc-toolkit-1.9.16 gnu-parallel qbatch/git minc-toolkit-extras/1.9.16`
+`module load minc-toolkit/1.9.16 minc-stuffs/0.1.21 minc-toolkit-extras/1.9.16`
 
 The ways to use the script are either by file:
 
