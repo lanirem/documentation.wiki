@@ -45,9 +45,9 @@ Check the preprocessed files and that's it.
 ```
 #!/bin/bash
 #Script to do optimal preprocessing on in-vivo/ex-vivo structural scans
-#Taken using the CIC Bruker 7T
+#Taken using the LANIREM Bruker 7T
 #usage:
-#mouse-preprocessing-v2.sh input.mnc output.mnc
+#rat-preprocessing-v2.sh input.mnc output.mnc
 
 #Operations
 # centers brain in space
