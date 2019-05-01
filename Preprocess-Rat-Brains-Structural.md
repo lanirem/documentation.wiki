@@ -18,7 +18,7 @@ First, have your rat brains in MINC.
 
 Use the tool `rat-preprocessing.sh` at the end of this page or inside the module `minc-toolkit-extras`.
 
-### LAVIS instructions.
+### LAVIS instructions:
 
 Load the modules:
 
