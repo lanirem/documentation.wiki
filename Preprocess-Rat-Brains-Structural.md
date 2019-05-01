@@ -9,6 +9,9 @@ Your rat data may need preprocessing, therefore here are the preprocessing steps
 
 First, have your rat brains in MINC.
 
+`dcm2mnc -usecoordinates -anon -dname rat1 -fname rat1_t1 rat1 rat1_minc_folder
+`
+
 ![MINC](https://i.imgur.com/McceRHe.png)
 
 ## Preprocessing
