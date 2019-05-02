@@ -1,4 +1,5 @@
-Eduardo Garza has developed a T1w sequence for the Bruker 7T Paravision version 6 that is:
+We have a T1w sequence for the Bruker 7T Paravision version 6 that is:
+
 1. In-vivo
 2. For Wistar rats (or similar)
 3. Manganese enhanced (Isabel Miranda's recipe)
