@@ -2,7 +2,7 @@ We have a T1w sequence for the Bruker 7T Paravision version 6 that is:
 
 1. In-vivo
 2. For Wistar rats (or similar)
-3. Manganese enhanced (Isabel Miranda's recipe)
+3. Manganese enhanced (Isabel Miranda's recipe of 0.4 mmol or 76.2 mg/kg)
 4. Able to be pre-processed using the in-house pipeline.
 5. Able to be processed for DBM and MagetBrain
 
