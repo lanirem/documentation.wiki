@@ -16,7 +16,7 @@ First, have your rat brains in MINC.
 
 ## Preprocessing
 
-Use the tool `rat-preprocessing.sh` at the end of this page or inside the module `minc-toolkit-extras`.
+Use the tool `rat-preprocessing-v2.sh` at the end of this page or inside the module `minc-toolkit-extras`.
 
 ### LAVIS instructions:
 
@@ -26,7 +26,7 @@ Load the modules:
 
 The ways to use the script are either by file:
 
-`rat-preprocessing.sh input output`
+`rat-preprocessing-v2.sh input output`
 
 Example: `rat-preprocessing.sh rat1_t1.mnc rat1_t1_preproc.mnc`
 
