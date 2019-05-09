@@ -22,7 +22,7 @@ Use the tool `rat-preprocessing.sh` at the end of this page or inside the module
 
 Load the modules:
 
-`module load minc-toolkit/1.9.16 minc-stuffs/0.1.21 minc-toolkit-extras/1.9.16`
+`module load minc-toolkit-v2/1.9.17 minc-stuffs/0.1.24 minc-toolkit-extras/24abr2019`
 
 The ways to use the script are either by file:
 
