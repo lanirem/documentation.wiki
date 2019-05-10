@@ -24,6 +24,12 @@ Load the modules:
 
 `module load minc-toolkit-v2/1.9.17 minc-stuffs/0.1.24 minc-toolkit-extras/24abr2019`
 
+then load ANTs:
+
+`module load ants/`
+
+Otherwise, it will use the ANTs in minc-toolkit which is old and does not work well.
+
 The ways to use the script are either by file:
 
 `rat-preprocessing-v2.sh input output`
