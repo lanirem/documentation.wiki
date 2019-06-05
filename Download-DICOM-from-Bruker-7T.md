@@ -3,7 +3,7 @@ After creating the DICOM of your study or sequence in Paravision, you need to do
 1. Look for the path.
 Go into the server
 `ssh nmrsu@172.24.140.48`
-`password: topspin`
+`password: ask Eduardo or Luis`
 
 2. Search your dataset (example).
 `/mnt/pvDatasets3/nmrsu/20190430_133529_B03_Garza_Prueba_Uso_1_1_1`
