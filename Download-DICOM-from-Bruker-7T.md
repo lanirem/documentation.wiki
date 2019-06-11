@@ -11,4 +11,6 @@ Go into the server
 3. Open new terminal window and download using `rsync` or `scp`.
 ```rsync -avzhe ssh --progress --ignore-existing nmrsu@172.24.140.48://mnt/pvDatasets3/nmrsu/20190430_114008_B03_Garza_Manganeso_AH53B_1_1 .```
 
+When you download the whole folder, you can also use [Bruker2Nifti](https://github.com/SebastianoF/bruker2nifti) to directly convert from the native Paravision format to nifti.
+
 Done
