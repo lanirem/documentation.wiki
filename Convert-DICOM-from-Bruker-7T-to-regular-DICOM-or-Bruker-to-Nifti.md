@@ -51,7 +51,6 @@ done
 
 ### Bruker to Nifti
 
-*Install [Bruker2Nifti](https://github.com/SebastianoF/bruker2nifti).
-
-*Use the GUI or Command Line.
+1. Install [Bruker2Nifti](https://github.com/SebastianoF/bruker2nifti).
+2. Use the GUI or Command Line.
 
