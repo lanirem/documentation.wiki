@@ -5,6 +5,10 @@ This is an example from a T1w FLASH for DBM.
 
 Transform the nifti (Bruker2Nifti) to MNC. Separate the time using `fslsplit`, then use ants.
 
+`nii2mnc rat.nii.gz rat.mnc`
+
+`fslsplit rat.nii.gz -t`
+
 ```
 antsRegistration --dimensionality 3 --float 0 --output [reg_1,rat1_reg.mnc] --interpolation Linear --use-histogram-matching 0 --initial-moving-transform [rat1.mnc,rat2.mnc,1] --transform Rigid[0.1] --metric MI[rat1.mnc,rat2.mnc,1,64,None] --convergence [2000x1000x500x250x100,1e-6,10] --shrink-factors 4x3x2x1x1 -s 2x1.5x1x0.5x0vox -v
 ```
