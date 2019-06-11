@@ -53,4 +53,18 @@ done
 
 1. Install [Bruker2Nifti](https://github.com/SebastianoF/bruker2nifti).
 2. Use the GUI or Command Line.
+3. Choose the whole folder or the folder that contains your sequence and convert that.
+
+### If you have Repetitions
+
+Sometimes you want to increase SNR by adding repetitions of the same sequence. If that is the case, Bruker Paravision to DICOM will add all repetitions to the same folder, making it really hard to tell which is which. For that I use `Bruker2Nifti`. It creates a nifti file with `reps` time dimensions (i.e. 2 for 2 reps). You can use `FSLsplit` to split the files by time.
+
+```
+bruker2nifti -i 20190605_131558_B03GrazaIsabelMang_AH81_1_1 -o test -correct_slope
+```
+
+After that you can average the images using antsRegistration and then 
+
+
+
 
