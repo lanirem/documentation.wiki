@@ -1,5 +1,7 @@
 Paravision adds a slope to all DICOM T1w data (that we know). This produces errors in our structural scripts. To avoid this, we need to do several steps:
 
+### Bruker DICOM to normal DICOM (no slope).
+
 1. Download DCMTK
 
 `sudo apt install dcmtk`
@@ -46,3 +48,10 @@ dcm2mnc -usecoordinates -anon -dname ${i} -fname ${i}_t1 ${file} ${mincdir}
 
 done
 ```
+
+### Bruker to Nifti
+
+*Install [Bruker2Nifti](https://github.com/SebastianoF/bruker2nifti).
+
+*Use the GUI or Command Line.
+
