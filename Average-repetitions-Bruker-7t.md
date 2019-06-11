@@ -10,3 +10,7 @@ antsRegistration --dimensionality 3 --float 0 --output [reg,rat2_reg.mnc] --inte
 ```
 
 Then you average
+
+```
+mincaverage rat1.mnc rat2.mnc rat_out.mnc
+```
