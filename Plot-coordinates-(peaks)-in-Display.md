@@ -56,3 +56,4 @@ Open display with `obj` file and template.
 
 Thats it.
 
+Note: The polygons are shown in the same order as the tag file. 
