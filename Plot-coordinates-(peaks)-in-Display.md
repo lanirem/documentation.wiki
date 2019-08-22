@@ -52,9 +52,7 @@ Open display with `obj` file and template.
 
 `Display template.mnc peak.obj`
 
+![spheres in rat brain](https://github.com/lanirem/documentation/blob/master/Screenshot%20from%202019-08-22%2012-32-17.png)
+
 Thats it.
-
-
-
-
 
