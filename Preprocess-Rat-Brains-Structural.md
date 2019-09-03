@@ -22,7 +22,7 @@ Use the tool `rat-preprocessing-v2.sh` at the end of this page or inside the mod
 
 Load the modules:
 
-`module load minc-toolkit-v2/1.9.17 minc-stuffs/0.1.24 minc-toolkit-extras/24abr2019`
+`module load hdf5/1.8.18 netcdf/gcc/64/4.4.1.1 python36/3.6.8 minc-toolkit-v2/1.9.17 minc-stuffs/0.1.24 minc-toolkit-extras/24abr2019`
 
 then load ANTs:
 
