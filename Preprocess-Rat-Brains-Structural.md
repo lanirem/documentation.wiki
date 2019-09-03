@@ -26,7 +26,7 @@ Load the modules:
 
 then load ANTs:
 
-`module load ants/9Mayo09`
+`module load ants/9may09`
 
 Otherwise, it will use the ANTs in minc-toolkit which is old and does not work well.
 
