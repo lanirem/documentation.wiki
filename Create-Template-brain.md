@@ -24,6 +24,14 @@ The steps are:
 `volrot -y_rotation -90 $tmpdir/centered.mnc $tmpdir/rotate.mnc`
 `volflip -y $tmpdir/rotate.mnc $tmpdir/flip.mnc`
 
+* Make 0tsu mask
+
+`ImageMath 3 mask.mnc ThresholdAtMean flip.mnc 0.5`
+
+`ImageMath 3 mask2.mnc GetLargestComponent mask.mnc`
+
+`rm -v mask.mnc; mv mask2.mnc mask.mnc`
+
 * Make a full-scan mask to short-circuit some N4 sillyness
 `minccalc -byte -unsigned -expression 'A[0]?1:1' $tmpdir/flip.mnc $tmpdir/fullmask.mnc`
 
