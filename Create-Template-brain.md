@@ -2,6 +2,8 @@ This tutorial uses the Ajolote brian project.
 
 In this project, I needed to create a new template brain for atlas segmentation. These are the steps I took and can be taken with any other animal brain. I also made a script example for the preprocesing.
 
+I used only `minc tools` because the `clean_and_center.pl` from Gabriel A. Devenyi is used in minc. You can find that script in the `minc-toolkit-extras` module and in this github.
+
 The steps are:
 
 1. Preprocess and N4 the raw inputs conservatively (otsu mask)
