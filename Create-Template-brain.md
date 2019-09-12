@@ -1,4 +1,4 @@
-This tutorial uses the Ajolote brian project.
+This tutorial uses the Axolotl brian project.
 
 In this project, I needed to create a new template brain for atlas segmentation. These are the steps I took and can be taken with any other animal brain. I also made a script example for the preprocesing.
 
