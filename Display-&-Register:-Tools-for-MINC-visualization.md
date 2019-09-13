@@ -2,7 +2,7 @@ If you are using MINC files, you need to use Display & Register.
 
 Display is used to visualize from just the images up to the statistical analysis done with RMINC.
 
-For Display tutorials see:
+* For Display tutorials see:
 
 [https://en.wikibooks.org/wiki/MINC/VisualTools/Display](https://en.wikibooks.org/wiki/MINC/VisualTools/Display)
 
@@ -10,7 +10,7 @@ For Display tutorials see:
 
 Register is used to compare images directly. It is very useful to see registration or normalization results.
 
-For Register see:
+* For Register see:
 
 [https://en.wikibooks.org/wiki/MINC/VisualTools/register](https://en.wikibooks.org/wiki/MINC/VisualTools/register)
 
