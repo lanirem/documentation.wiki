@@ -9,6 +9,9 @@ The LANIREM is made up of several people:
 * Juan Ortiz - Lab Physicist (Small species MRI) [juanortiz64@gmail.com](juanortiz64@gmail.com)
 * Erick Pasaye - Lab Physicist (Human MRI) [pasayeric@hotmail.com](pasayeric@hotmail.com)
 
+
+
+
 --
 
 Eduardo Garza
