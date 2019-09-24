@@ -91,6 +91,11 @@ The Pydpiper runs on the cluster and the terminal, therefore you cannot close th
 
 Once your pipeline has run to completion, you are ready to quality control your outputs. In your run directory, look for the `pipeline_name_processed` directory, in which there will be a folder for each subject, within which there is a `tmp` folder. In the `tmp` folder, you will have a image you can use to check if your registrations were successful, ending in `lsq6_QC_image.png`. Check this for each subject. 
 
+![LSQ6 Montage](https://github.com/lanirem/documentation/blob/master/LSQ6_montage.jpg)
+
+![LSQ12 Montage](https://github.com/lanirem/documentation/blob/master/LSQ12_montage.jpg)
+
+
 Assuming your scans have passed quality control, you are ready to look for results. Within your run folder you will have a determinants.csv, in which the absolute paths to your absolute and relative jacobians lives. You'll have columns with paths to both the Absolute Jacobians (log_full_det) and the Relative Jacobinas (log_nlin_det).
 
 ```
@@ -102,6 +107,10 @@ xfm,inv_xfm,fwhm,log_nlin_det,log_full_det
 ```
 
 The next thing to look at is blurring factor, which shows up near the end of the file (0,0.2). This allows some amount of deformation "bleeding" from one voxel to the nearby voxels. Some amount of influence on neighbouring voxels is necessary. It's unlikely that only a single voxel would grow or shrink in isolation, it must "tug" on surrounding tissue. It smooths out the deformation field which you can imagine as a 3D grid embedded in your scans. Generally, 0.2 is what you want to use.
+
+The Jacobian maps look like this:
+
+![Jacobian Map subject 1](https://github.com/lanirem/documentation/blob/master/Screenshot%20from%202019-09-24%2008-48-52.png)
 
 In the terminal, navigate to the folder you made in step 1 for the statistical analysis. Load up the following modules in this order:
 
