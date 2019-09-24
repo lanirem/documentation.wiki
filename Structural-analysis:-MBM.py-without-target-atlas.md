@@ -21,6 +21,9 @@ file
 /mnt/MD1200B/egarza/egarza/fatrat/preproc/11_t1_pp.mnc
 /mnt/MD1200B/egarza/egarza/fatrat/preproc/12_t1_pp.mnc
 /mnt/MD1200B/egarza/egarza/fatrat/preproc/13_t1_pp.mnc
+.
+.
+.
 ```
 
 Now you can create a config: CIC.cfg file to override the defaults as follows: 
@@ -61,6 +64,10 @@ MBM.py \
 --maget-no-mask \
 --output-dir /mnt/MD1200B/egarza/egarza/fatrat/mbm/output
 ```
+
+Then just run the script `./run-script.sh`. If it doesn't run, make it executable.
+
+The Pydpiper runs on the cluster and the terminal, therefore you cannot close the window.
 
 `MBM.py`: the pipeline that will run the registrations. Running `MBM.py --help` in your terminal will give you a list of all the pipeline options. 
 
