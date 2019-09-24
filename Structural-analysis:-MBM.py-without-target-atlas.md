@@ -67,7 +67,7 @@ MBM.py \
 
 Then just run the script `./run-script.sh`. If it doesn't run, make it executable.
 
-The Pydpiper runs on the cluster and the terminal, therefore you cannot close the window.
+The Pydpiper runs on the cluster AND **the terminal**, therefore you cannot close the window.
 
 `MBM.py`: the pipeline that will run the registrations. Running `MBM.py --help` in your terminal will give you a list of all the pipeline options. 
 
@@ -91,8 +91,10 @@ The Pydpiper runs on the cluster and the terminal, therefore you cannot close th
 
 Once your pipeline has run to completion, you are ready to quality control your outputs. In your run directory, look for the `pipeline_name_processed` directory, in which there will be a folder for each subject, within which there is a `tmp` folder. In the `tmp` folder, you will have a image you can use to check if your registrations were successful, ending in `lsq6_QC_image.png`. Check this for each subject. 
 
+LSQ6 Montage:
 ![LSQ6 Montage](https://github.com/lanirem/documentation/blob/master/LSQ6_montage.jpg)
 
+LSQ12 Montage:
 ![LSQ12 Montage](https://github.com/lanirem/documentation/blob/master/LSQ12_montage.jpg)
 
 
