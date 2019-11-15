@@ -11,7 +11,7 @@ FMRIPREP requires that the input data are organized according to the BIDS standa
 Even though 'fmriprep' comes with its own validator. It's recommended to run a [BIDS validator](https://github.com/bids-standard/bids-validator) separately before running the script. 
 
 ## Data
-For this tutorial, I'll be using a BIDS dataset of three subjects with two sessions of T1w, BOLD and an epi fieldmap: 
+For this tutorial, I'll be using a BIDS dataset of three subjects with two sessions of T1w, BOLD and epi fieldmap images: 
 ```
 Data
 ├── participants.tsv
