@@ -15,8 +15,7 @@ antsRegistration --dimensionality 3 --float 0 --output [reg_1,rat1_reg.mnc] --in
 ```
 Ants changes the dimensions, so we need to change that.
 
-`mincresample -like rat2.mnc rat1_reg.mnc rat1_reg_dim.mnc`
-
+`ConvertImage 3 input.nii.gz output.mnc`
 
 Then you average
 
