@@ -1,3 +1,7 @@
+Gibbs Ringing correction from mrtrix3
+
+[https://mrtrix.readthedocs.io/en/latest/reference/commands/mrdegibbs.html](https://mrtrix.readthedocs.io/en/latest/reference/commands/mrdegibbs.html)
+
 Run
 
 `mrdegibbs input output`
