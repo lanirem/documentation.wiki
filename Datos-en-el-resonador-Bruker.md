@@ -25,7 +25,8 @@ sesamo8:/volume1/bruker
 En este ejemplo, vemos que `/mnt/pvDatasets2` y `/mnt/pvDatasets3` están llenos.
 
 
-## Cómo borrar archivos
+## Cómo borrar archivos.
+### Opción 1
 El script `/home/nmrsu/software/tools/borra_lo_respaldado.sh` Hace la vida fácil. Este script solo corre en la carpeta `/mnt/pvDatasets?/USER` de cada `USER`. Es decir, `nmrsu` no le puede borrar datos a `grvite`, por ejemplo. Si `grvite` quiere borrar sus archivos con este script, debe copiar el script a su cuenta. El script es fácil de usar, y tiene un *help* que se despliega si se invoca sin argumentos:
 
 ```
@@ -45,13 +46,48 @@ Ejemplo:
 Opciones:
  -deveras   De verdad borra. El default es nada mas avisar.
 
+PLUS:
+  <prefijo> puede contener wildcards.
+            Por ejemplo 202002*ventriculomegalia borraria carpetas de 
+            febrero de 2020 que tengan la cadena de caracteres ventriculomegalia.
+
+
 ATENCION:
   Esta configurado para buscar los datos en /mnt/pvDatasets3/nmrsu
                            y el respaldo en /mnt/sesamo8/pvDatasets3/nmrsu
 ```
 
-:warning: El usuario `nmrsu` es usado por varias personas (Juan Ortiz, Eduardo Garza, Luis Concha, Sarael Alcauter). Entonces, **usar este script como `nmrsu` puede  borrar archivos de otras personas**. Muuuucho cuidado al momento de especificar el `prefijo` que va en el script. 
+### Opción 2
+Si ya tienes una lista de las carpetas que quieres borrar, ponla en un archivo de texto simple y utiliza el script `borra_con_lista.sh`.
+
+```
+[nmrsu@CZC4431XB6 ~]$ borra_con_lista.sh 
+ERROR: Especifica una archivo con la lista de carpetas a borrar
+
+  borra_lo_respaldado.sh <lista.txt> [opciones]
+
+El archivo lista debe contener una carpeta por línea,
+con el nombre de la carpeta relativo a /mnt/pvDatasets3/nmrsu
+
+Ejemplo:
+
+  borra_lo_respaldado.sh datosquepuedoborrar.txt
+
+Opciones:
+ -deveras   De verdad borra. El default es nada mas avisar.
+
+ATENCION:
+  Esta configurado para buscar los datos en /mnt/pvDatasets3/nmrsu
+                           y el respaldo en /mnt/sesamo8/pvDatasets3/nmrsu
+
+```
+
+
+
+:warning: El usuario `nmrsu` es usado por varias personas (Juan Ortiz, Eduardo Garza, Luis Concha, Sarael Alcauter). Entonces, **usar estos scripts como `nmrsu` puede  borrar archivos de otras personas**. Muuuucho cuidado al momento de especificar el `prefijo` o la `lista` que van en el script. 
 
 :construction: En el futuro cercano, cuando llegue la nueva consola con Paravision 7, tendremos cuentas para cada laboratorio, y se evitará el riesgo antes planteado.
+
+
 
 
